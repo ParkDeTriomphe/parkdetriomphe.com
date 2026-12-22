@@ -20,54 +20,91 @@
 <main id="main" class="doc">
   <div class="doc-head">
     <a href="/"><img class="logo" src="/assets/logo.svg" alt="Park de Triomphe home"></a>
-    <h1>Park de Triomphe valet app: privacy notice (DRAFT)</h1>
+    <h1>Park de Triomphe valet app: privacy notice (DRAFT v2)</h1>
   </div>
   <p class="draft-banner" role="note">Draft for review. Not in effect. Bracketed text is still to be completed.</p>
   <p><strong>Last updated:</strong> <mark class="draft-field">[publish date]</mark>  <strong>Effective:</strong> <mark class="draft-field">[publish date]</mark></p>
   <h2>Who this notice is for</h2>
-  <p>This notice covers the Park de Triomphe valet app and the services behind it. It's for residents whose cars are parked by a valet team using the app, their visitors, and the valet staff and managers who use it. Our separate <a href="/privacy/">website privacy notice</a> covers parkdetriomphe.com.</p>
+  <p>This notice covers the Park de Triomphe valet app, the visitor sign-up page at the valet stand, and the services behind them. It's for residents whose cars are parked by a valet team using the app, their visitors, and the valet staff and managers who use it. Our separate <a href="/privacy/">website privacy notice</a> covers parkdetriomphe.com.</p>
   <p>Park de Triomphe is a brand of Ameya Holdings LLC ("we", "us"). We provide the app to your building or its valet operator. <mark class="draft-field">[Counsel: confirm role wording. Draft: "Your building or valet operator decides how the valet service is run; we process this information on its behalf to provide the app."]</mark></p>
   <h2>What we collect</h2>
-  <p><strong>About residents:</strong> your name, unit, mobile number, preferred language and sign-in name. We use your mobile number only to run the valet service. We don't use it for marketing.</p>
-  <p><strong>About cars:</strong> make, model, colour, plate and plate state, key tag, and the people allowed to collect the car.</p>
-  <p><strong>About visitors:</strong> name, plate, an optional callback number, and who approved the visit by phone.</p>
-  <p><strong>About valet activity:</strong> car moves, key handovers and who collected the car; condition marks and written notes (no photos); shift handovers, including cash counts; problem reports; and garage access PINs, which are stored encrypted.</p>
-  <p><strong>About staff and managers:</strong> name, role, the buildings you work at and your sign-in name, plus a record of setup changes you make.</p>
-  <p><strong>If you turn on alerts (staff):</strong> a notification token for your phone, along with its platform, app language and when it was last used, so we can send you car requests.</p>
-  <p><strong>Technical information:</strong> if the app crashes, a crash report with personal details removed is sent to our own servers.</p>
-  <p>We don't collect your location, use your camera, send text messages, use advertising or analytics tools in the app, or use a third-party crash-reporting service.</p>
+  <p><strong>About residents:</strong> your name, unit, mobile number, preferred language and sign-in name. We use your mobile number only to run the valet service, never for marketing.</p>
+  <p><strong>About cars:</strong> make, model, year (if given), colour, plate and plate state, key tag, the people allowed to collect the car, and the name of the person who collected it each time.</p>
+  <p><strong>About visitors:</strong></p>
+  <ul>
+    <li>name, make and model, plate, an optional callback number, and who approved the visit by phone;</li>
+    <li>if you sign up at the valet stand's web page: your name as it appears on your ID and your mobile number, which we confirm with a one-time code.</li>
+  </ul>
+  <p><strong>About valet activity:</strong></p>
+  <ul>
+    <li>car stays, key moves and car history;</li>
+    <li>condition marks and written notes, with no photos;</li>
+    <li>shift handovers: car, key, ticket and cash counts, who counted, and any reason given for closing a shift;</li>
+    <li>problem reports, which are free text;</li>
+    <li>garage access PINs, stored encrypted with the garage they open. Each time a valet views a PIN, the view is recorded and shown to the car's owner.</li>
+  </ul>
+  <p><strong>About staff and managers:</strong> name, role, the buildings you work at and your sign-in name. When you change the setup, we record who and what was changed, with the old and new values.</p>
+  <p><strong>Sign-in:</strong> our sign-in service holds your sign-in name, a scrambled (hashed) version of your password and your building group. It doesn't hold your name or email address. Managers issue temporary passwords and hand them over in person.</p>
+  <p><strong>Technical information:</strong></p>
+  <ul>
+    <li>if the app crashes, a report is sent to our own servers with only the place in the code where it failed, the app version and build, the operating system, the screen and a fix reference. It never includes the error message or anything you typed;</li>
+    <li>our servers keep request logs;</li>
+    <li>IP addresses are used briefly, to block abuse, and aren't stored;</li>
+    <li>the app checks Expo's update service for app fixes when it opens, which shares your device type and app version with Expo.</li>
+  </ul>
+  <p>We don't collect your location, use your camera or contacts, or use advertising or analytics tools in the app. We don't send text messages today.</p>
   <h2>How we use it</h2>
-  <p>We use this information only to run the valet service: to park, keep and return cars, check who may collect them, hand work over between shifts, deal with problems and claims, keep the service secure and fix faults.</p>
+  <p>We use this information only to run the valet service: to park, keep and return cars, check who may collect them, let visitors in, hand work over between shifts, deal with problems and claims, keep the service secure, and fix faults.</p>
   <p>We don't sell personal information or share it for advertising.</p>
   <h2>Who we share it with</h2>
   <ul>
     <li><strong>Your building or valet operator,</strong> which runs the service.</li>
     <li><strong>Service providers that run the app for us:</strong></li>
   <ul>
-    <li>Amazon Web Services: hosting in the United States, region us-east-2;</li>
-    <li>Expo, with Apple's or Google's notification service: delivering alerts to staff phones;</li>
-    <li><mark class="draft-field">[email provider, if any app emails are sent]</mark>.<br>They may use the information only to provide their service to us.</li>
+    <li>Amazon Web Services: hosting in the United States;</li>
+    <li>Expo: delivering app updates;</li>
+    <li><mark class="draft-field">[sign-in service host, named at launch]</mark>.<br>They may use the information only to provide their service to us.</li>
   </ul>
     <li><strong>Authorities,</strong> where the law requires it, or to protect people, property or our rights.</li>
   </ul>
   <h2>How long we keep it</h2>
+  <p><strong>Visitors:</strong></p>
   <ul>
-    <li><strong>Valet work:</strong> records of held or paper-form work have names removed 90 days after a manager resolves them, unless they're needed for a claim or a legal hold.</li>
-    <li><strong>Accounts:</strong> deleted 90 days after a person leaves their last building.</li>
-    <li><strong>Alert tokens:</strong> deleted when you turn alerts off or sign out, immediately when your access ends, and in any case after 90 days without use.</li>
-    <li><strong>Crash logs:</strong> 30 days.</li>
-    <li><strong>Backups:</strong> <mark class="draft-field">[backup period, from engineering]</mark>.</li>
+    <li>unused valet-stand sign-ups: deleted after 1 day;</li>
+    <li>used sign-ups and visit records: <mark class="draft-field">[proposed: deleted 90 days after the last visit]</mark>.</li>
+  </ul>
+  <p><strong>Valet activity:</strong></p>
+  <ul>
+    <li>stays, key moves, car history, notes, handovers, setup records and PIN view records: <mark class="draft-field">[proposed: kept 2 years, then deleted]</mark>;</li>
+    <li>problem reports and incidents: <mark class="draft-field">[proposed: kept 6 years, the period for property-damage claims in New Jersey, then deleted; counsel to confirm]</mark>;</li>
+    <li>held or paper-form work: names removed 90 days after a manager resolves it, unless it's needed for a claim or a legal hold.</li>
+  </ul>
+  <p><strong>People and cars:</strong></p>
+  <ul>
+    <li>sign-in accounts: deleted 90 days after a person leaves their last building, but not while related work is on hold;</li>
+    <li>profiles of people and cars that have been removed: <mark class="draft-field">[proposed: names and contact details removed 90 days after removal, unless linked to an open claim]</mark>.</li>
+  </ul>
+  <p><strong>If the building's contract ends:</strong> <mark class="draft-field">[proposed: all of the building's data is deleted within 90 days, unless the law or an open claim requires otherwise]</mark>.</p>
+  <p><strong>Logs and backups:</strong></p>
+  <ul>
+    <li>server and crash logs: 30 days;</li>
+    <li>database backups: 7 days.</li>
   </ul>
   <h2>Security</h2>
-  <p>Data is encrypted in transit. Garage PINs are encrypted at rest, and the data stored on valet phones is encrypted. Sign-in codes are shown once to a manager and handed over in person. Only staff who need access have it.</p>
+  <ul>
+    <li><strong>In transit:</strong> traffic between the app and our servers is encrypted.</li>
+    <li><strong>At rest:</strong> the database is encrypted. Garage PINs are encrypted separately.</li>
+    <li><strong>On valet phones:</strong> data is stored in an encrypted database, with a key that stays on that phone, and isn't included in phone backups.</li>
+    <li><strong>Access:</strong> only staff who need access have it.</li>
+  </ul>
   <h2>Your choices and rights</h2>
-  <p>You can ask us, or your building's manager, to see, correct or delete your information. Accounts are created and removed by managers. To delete yours, ask your manager or email <mark class="draft-field">[support@parkdetriomphe.com]</mark>. We may keep what the law, or an open claim, requires. We will reply within <mark class="draft-field">[45]</mark> days. <mark class="draft-field">[Counsel: state-law rights wording, given Amé's role.]</mark></p>
+  <p>You can ask us, or your building's manager, to see, correct or delete your information. Accounts are created and removed by managers. To delete yours, ask your manager or email support@parkdetriomphe.com. We may keep what the law, or an open claim, requires. We will reply within <mark class="draft-field">[45]</mark> days. <mark class="draft-field">[Counsel: state-law rights wording, given Amé's role.]</mark></p>
   <h2>Children</h2>
   <p>The app isn't meant for children under 13 to use, and we don't knowingly collect their information.</p>
   <h2>Changes</h2>
   <p>If we make important changes, we'll update the dates above and tell the building or operator. We'll also show a notice in the app.</p>
   <h2>Contact</h2>
-  <p>Ameya Holdings LLC, <mark class="draft-field">[postal address]</mark>, <mark class="draft-field">[privacy email]</mark>.</p>
+  <p>Ameya Holdings LLC, <mark class="draft-field">[postal address]</mark>, support@parkdetriomphe.com.</p>
 </main>
 <footer class="site-footer">
   <span class="motto"><span data-egg>e</span> pluribus unum</span><span class="sep" aria-hidden="true">&middot;</span><span>&copy; 2026 Park de Triomphe. All rights reserved.</span><span class="sep" aria-hidden="true">&middot;</span><a href="/privacy/">Privacy</a><span class="sep" aria-hidden="true">&middot;</span><button type="button" class="link-button" data-consent-open>Cookie settings</button>
