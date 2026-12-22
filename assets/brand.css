@@ -1,8 +1,23 @@
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/cormorant-garamond-latin-600.woff2') format('woff2');
+}
 :root {
-  --brand-primary: #773FFF;
-  --brand-accent: #FCAF23;
-  --brand-bg: #FFFFFF;
-  --brand-text: #242424;
-  --font-heading: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* Official Park de Triomphe tokens (website-design-kit TOKENS.json v0.2.2) */
+  --brand-page: #F7F5F0;
+  --brand-surface: #FFFFFF;
+  --brand-ink: #17252D;
+  --brand-muted: #42535B;
+  --brand-action: #1B554F;
+  --brand-on-action: #FFFFFF;
+  --brand-focus: #005FCC;
+  --brand-gold-on-light: #8A6A35;
+  --brand-gold-on-ink: #C9A86A;
+  --brand-night: #0F1A20;
+  --brand-stone: #EFEAE0;
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: system-ui, sans-serif;
 }
