@@ -49,7 +49,7 @@
   <ul>
     <li>if the app crashes, a report is sent to our own servers with only the place in the code where it failed, the app version and build, the operating system, the screen and a fix reference. It never includes the error message or anything you typed;</li>
     <li>our servers keep request logs;</li>
-    <li>IP addresses are used briefly, to block abuse, and aren't stored;</li>
+    <li>our sign-in service records sign-in events (time, account and IP address) to keep accounts secure; other IP addresses are used briefly, to block abuse, and aren't stored;</li>
     <li>the app checks Expo's update service for app fixes when it opens, which shares your device type and app version with Expo.</li>
   </ul>
   <p>We don't collect your location, use your camera or contacts, or use advertising or analytics tools in the app. We don't send text messages today.</p>
@@ -61,9 +61,8 @@
     <li><strong>Your building or valet operator,</strong> which runs the service.</li>
     <li><strong>Service providers that run the app for us:</strong></li>
   <ul>
-    <li>Amazon Web Services: hosting in the United States;</li>
-    <li>Expo: delivering app updates;</li>
-    <li><mark class="draft-field">[sign-in service host, named at launch]</mark>.<br>They may use the information only to provide their service to us.</li>
+    <li>Amazon Web Services: hosting in the United States (Ohio region), including our own sign-in service, which we run ourselves;</li>
+    <li>Expo: delivering app updates.<br>They may use the information only to provide their service to us.</li>
   </ul>
     <li><strong>Authorities,</strong> where the law requires it, or to protect people, property or our rights.</li>
   </ul>
@@ -71,25 +70,29 @@
   <p><strong>Visitors:</strong></p>
   <ul>
     <li>unused valet-stand sign-ups: deleted after 1 day;</li>
-    <li>used sign-ups and visit records: <mark class="draft-field">[proposed: deleted 90 days after the last visit]</mark>.</li>
+    <li>each visit record: <mark class="draft-field">[proposed: deleted 90 days after that visit]</mark>;</li>
+    <li>a visitor's sign-up: <mark class="draft-field">[proposed: deleted 90 days after their last visit]</mark>;</li>
+    <li>a visitor's car (plate and description): <mark class="draft-field">[proposed: removed 90 days after the visit]</mark>. The parking record itself is kept as valet activity below, without the visitor's details.</li>
   </ul>
   <p><strong>Valet activity:</strong></p>
   <ul>
-    <li>stays, key moves, car history, notes, handovers, setup records and PIN view records: <mark class="draft-field">[proposed: kept 2 years, then deleted]</mark>;</li>
-    <li>problem reports and incidents: <mark class="draft-field">[proposed: kept 6 years, the period for property-damage claims in New Jersey, then deleted; counsel to confirm]</mark>;</li>
+    <li>stays, key moves, car history, release requests, notes, handovers, printed-form records, setup records (including the names of people changed) and PIN view records: <mark class="draft-field">[proposed: kept 2 years, then deleted]</mark>;</li>
+    <li>problem reports and incidents: <mark class="draft-field">[proposed: kept 6 years, the period for property-damage claims in New Jersey, then deleted; counsel to confirm]</mark>. The parking records, key moves, condition reports and forms linked to an incident are kept for as long as the incident;</li>
     <li>held or paper-form work: names removed 90 days after a manager resolves it, unless it's needed for a claim or a legal hold.</li>
   </ul>
   <p><strong>People and cars:</strong></p>
   <ul>
     <li>sign-in accounts: deleted 90 days after a person leaves their last building, but not while related work is on hold;</li>
-    <li>profiles of people and cars that have been removed: <mark class="draft-field">[proposed: names and contact details removed 90 days after removal, unless linked to an open claim]</mark>.</li>
+    <li>profiles of people that have been removed: <mark class="draft-field">[proposed: names and contact details removed 90 days after removal, unless linked to an open claim]</mark>;</li>
+    <li>cars that have been removed: <mark class="draft-field">[proposed: plate, owner link and garage PIN removed 90 days after removal, unless linked to an open claim]</mark>. Make, model and colour may stay in the history.</li>
   </ul>
-  <p><strong>If the building's contract ends:</strong> <mark class="draft-field">[proposed: all of the building's data is deleted within 90 days, unless the law or an open claim requires otherwise]</mark>.</p>
+  <p><strong>If a building's contract ends:</strong> <mark class="draft-field">[proposed: all of that building's data is deleted within 90 days, unless the law or an open claim requires otherwise]</mark>. The operator's account is deleted the same way once its last building ends, except billing records we must keep by law.</p>
   <p><strong>Logs and backups:</strong></p>
   <ul>
-    <li>server and crash logs: 30 days;</li>
-    <li>database backups: 7 days.</li>
+    <li>server and crash logs, sign-in event records, and internal processing records: 30 days;</li>
+    <li>database backups: about 7 days. Data we delete can stay in a backup for about 7 more days, until our automatic clean-up removes it.</li>
   </ul>
+  <p><strong>Legal holds:</strong> if information is needed for a claim, an investigation or a legal requirement, we keep it until that ends, then delete it on the schedule above.</p>
   <h2>Security</h2>
   <ul>
     <li><strong>In transit:</strong> traffic between the app and our servers is encrypted.</li>
