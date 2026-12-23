@@ -35,6 +35,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-focus); o
 .logo.logo-mark { width: 7rem; }
 .brand-name { font: 600 3.25rem/1.1 var(--font-heading); margin: 0 0 1rem; }
 .brand-name--primary { color: var(--brand-ink); }
+/* Official display wordmark (handoff v0.6), outlined; only at 240 px wide or more. */
+.wordmark { display: block; width: 340px; max-width: 100%; min-width: 240px; height: auto; margin: 0 auto; }
 .tagline { font: 600 1.75rem/1.25 var(--font-heading); margin: 0 0 1rem; }
 .description { margin: 0 auto 1.75rem; max-width: 32rem; }
 .badge {
